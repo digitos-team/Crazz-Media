@@ -20,4 +20,16 @@
         line-height: 1.6;
         -webkit-font-smoothing: antialiased;
     }
+
+    @font-face {
+        font-family: 'Genty';
+        src: url('./assets/fonts/GentyDemo-Regular.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    .font-genty {
+        font-family: 'Genty', sans-serif;
+    }
 }

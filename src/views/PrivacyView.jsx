@@ -152,7 +152,7 @@ export default function PrivacyView() {
                         </p>
                         <div className="mt-6 p-6 bg-white/5 rounded-2xl border border-white/10 max-w-sm">
                             <p className="text-white font-black uppercase tracking-widest text-sm mb-2">Crazz Media HQ</p>
-                            <p className="text-gray-300 mb-1">Email: sync@crazzmedia.io</p>
+                            <p className="text-gray-300 mb-1">Email: info.crazzmedia@gmail.com</p>
                             <p className="text-gray-300">Subject: Data Privacy Query</p>
                         </div>
                     </div>

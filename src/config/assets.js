@@ -1,9 +1,10 @@
 import contactVideo from "../assets/videos/contact-us.mp4";
 import aboutVideo from "../assets/videos/about-us.mp4";
 import homeVideo from "../assets/videos/home-page.mp4";
+import logo from "../assets/crazz-media-logo.png";
 
 export const ASSETS_CONFIG = {
-  logo: "https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=200",
+  logo: logo,
   hero: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200",
   whyUs:
     "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=1200",

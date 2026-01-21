@@ -1,14 +1,15 @@
 import React from 'react';
-import { Instagram, Linkedin, Mail, MessageSquare, ArrowRight, Zap, Target, TrendingUp } from 'lucide-react';
+import { Instagram, Mail, MessageCircle, ArrowRight, Zap, Target, TrendingUp } from 'lucide-react';
+import { LinkedInIcon } from '../components/common/Icons';
 import { ASSETS_CONFIG } from '../config/assets';
 import { SectionHeader } from '../components/common/SectionHeader';
 
 export function ContactView() {
     const handles = [
-        { n: 'INSTAGRAM', i: <Instagram size={28} />, v: '@crazzmedia', color: 'bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7]' },
-        { n: 'LINKEDIN', i: <Linkedin size={28} />, v: '/company/crazzmedia', color: 'bg-[#0077b5]' },
-        { n: 'EMAIL HQ', i: <Mail size={28} />, v: 'sync@crazzmedia.io', color: 'bg-stone-700' },
-        { n: 'DIRECT SYNC', i: <MessageSquare size={28} />, v: 'chat.crazzmedia.io', color: 'bg-violet-600' }
+        { n: 'INSTAGRAM', i: <Instagram size={28} />, v: '@crazzmedia', color: 'bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7]', link: 'https://www.instagram.com/crazzmedia?igsh=NzQ5d2hkMno3eDA1&utm_source=qr' },
+        { n: 'LINKEDIN', i: <LinkedInIcon size={28} />, v: 'Crazz Media', color: 'bg-[#0077b5]', link: 'https://www.linkedin.com/company/107023675/' },
+        { n: 'EMAIL HQ', i: <Mail size={28} />, v: 'info.crazzmedia@gmail.com', color: 'bg-stone-700', link: 'mailto:info.crazzmedia@gmail.com' },
+        { n: 'WHATSAPP', i: <MessageCircle size={28} />, v: 'Chat Now', color: 'bg-green-500', link: 'https://wa.me/919082287249' }
     ];
 
     return (
@@ -61,15 +62,20 @@ export function ContactView() {
                 <section className="max-w-7xl mx-auto px-8">
                     <SectionHeader subtitle="Communication Channels" title="Our Network." />
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-20">
-                        {handles.map((h, i) => (
-                            <div key={i} className="p-12 rounded-[48px] bg-[#fdfaf8] border border-stone-100 flex flex-col items-center text-center group transition-all hover:scale-105 hover:border-violet-600/20 shadow-sm cursor-pointer">
-                                <div className={`w-20 h-20 rounded-3xl ${h.color} flex items-center justify-center text-white mb-10 group-hover:rotate-6 transition-all shadow-xl`}>
-                                    {h.i}
-                                </div>
-                                <h4 className="text-[10px] font-black uppercase text-violet-600 mb-4 tracking-[0.4em]">{h.n}</h4>
-                                <p className="text-lg md:text-xl font-outfit font-black text-stone-900 tracking-tighter break-all">{h.v}</p>
-                            </div>
-                        ))}
+                        {handles.map((h, i) => {
+                            const Tag = h.link ? 'a' : 'div';
+                            const props = h.link ? { href: h.link, target: '_blank', rel: 'noopener noreferrer' } : {};
+
+                            return (
+                                <Tag key={i} {...props} className="p-12 rounded-[48px] bg-[#fdfaf8] border border-stone-100 flex flex-col items-center text-center group transition-all hover:scale-105 hover:border-violet-600/20 shadow-sm cursor-pointer">
+                                    <div className={`w-20 h-20 rounded-3xl ${h.color} flex items-center justify-center text-white mb-10 group-hover:rotate-6 transition-all shadow-xl`}>
+                                        {h.i}
+                                    </div>
+                                    <h4 className="text-[10px] font-black uppercase text-violet-600 mb-4 tracking-[0.4em]">{h.n}</h4>
+                                    <p className="text-base md:text-xl font-outfit font-black text-stone-900 tracking-tighter whitespace-nowrap">{h.v}</p>
+                                </Tag>
+                            );
+                        })}
                     </div>
                 </section>
             </div>
@@ -77,7 +83,7 @@ export function ContactView() {
             {/* 3. READY TO SCALE? */}
             <div className="relative bg-[#fdfaf8] py-24 border-b border-stone-100 text-black">
                 <section className="max-w-7xl mx-auto px-8 flex flex-col items-center text-center">
-                    <SectionHeader subtitle="Performance Logic" title="Ready for 4X ROAS?" />
+                    <SectionHeader subtitle="Performance Logic" title="Ready for ROAS?" />
                     <p className="text-stone-500 text-lg max-w-2xl mx-auto font-medium leading-relaxed mt-10 mb-16">
                         Stop guessing your growth strategy. Partner with the agency that treats marketing like engineering.
                         We build for results, not just reach.

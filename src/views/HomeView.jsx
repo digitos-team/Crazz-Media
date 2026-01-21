@@ -69,7 +69,7 @@ export function HomeView() {
                             <div className="w-10 h-10 rounded-xl bg-violet-600/20 flex items-center justify-center text-violet-400">
                                 <BarChart size={20} />
                             </div>
-                            <span className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-white/60 text-left">Up to 4X<br />ROAS</span>
+                            <span className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-white/60 text-left">Up to 10X<br />ROAS</span>
                         </div>
                     </div>
 
@@ -214,7 +214,7 @@ export function HomeView() {
                     </div>
                     <div className="grid grid-cols-2 gap-8">
                         {[
-                            { v: "4X", t: "Target ROAS" },
+                            { v: "20X", t: "Target ROAS" },
                             { v: "100%", t: "Tailored Strategy" },
                             { v: "Original", t: "Concept Execution" },
                             { v: "Scalable", t: "Growth Logic" }
@@ -233,7 +233,7 @@ export function HomeView() {
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-violet-600/10 blur-[120px] pointer-events-none" />
                 <section className="max-w-4xl mx-auto px-8 relative z-10">
                     <h3 className="text-2xl md:text-5xl font-black uppercase tracking-tighter mb-12 leading-none">
-                        Ready to scale your brand with <br /> high-impact marketing and up to 4X ROAS?
+                        Ready to scale your brand with <br /> high-impact marketing and maximum ROI?
                     </h3>
                     <button
                         onClick={() => navigate('/contact')}

@@ -114,7 +114,7 @@ export function ServicesView() {
                     </h1>
 
                     <p className="max-w-2xl mx-auto text-white/70 text-lg md:text-xl font-medium leading-relaxed">
-                        End-to-end digital marketing solutions designed to scale brands and deliver up to 4X ROAS.
+                        End-to-end digital marketing solutions designed to scale brands and  create crazy content.
                     </p>
 
                     <div className="pt-8">
@@ -178,13 +178,13 @@ export function ServicesView() {
                                 Because every campaign is built with a clear objective — growth.
                             </p>
                             <p className="text-stone-600 text-lg font-medium leading-relaxed">
-                                We combine creative excellence with performance marketing to help brands scale efficiently
-                                and achieve up to 4X ROAS.
+                               We combine creative excellence with performance marketing to help 
+                               brands scale efficiently and achieve...
                             </p>
                             <div className="p-8 bg-[#fdfaf8] rounded-3xl border border-stone-100 flex items-center gap-6 mt-12">
-                                <div className="w-16 h-16 rounded-2xl bg-white border border-stone-100 flex items-center justify-center text-violet-600 shadow-sm font-black text-xl italic">
+                                {/* <div className="w-16 h-16 rounded-2xl bg-white border border-stone-100 flex items-center justify-center text-violet-600 shadow-sm font-black text-xl italic">
                                     4X
-                                </div>
+                                </div> */}
                                 <div>
                                     <h5 className="font-black text-xs uppercase tracking-widest text-stone-900">Performance Logic</h5>
                                     <p className="text-stone-500 text-[11px] font-bold uppercase tracking-widest mt-1">Maximum ROAS Efficiency</p>
