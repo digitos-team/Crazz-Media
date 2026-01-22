@@ -214,7 +214,7 @@ export function HomeView() {
                     </div>
                     <div className="grid grid-cols-2 gap-8">
                         {[
-                            { v: "20X", t: "Target ROAS" },
+                            { v: "20+", t: "Worked With Brands" },
                             { v: "100%", t: "Tailored Strategy" },
                             { v: "Original", t: "Concept Execution" },
                             { v: "Scalable", t: "Growth Logic" }

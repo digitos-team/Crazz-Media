@@ -27,7 +27,7 @@ export function Navbar() {
             <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? scrolledBg : defaultBg}`}>
                 <div className="max-w-7xl mx-auto px-6 md:px-8 flex justify-between items-center">
                     <Link to="/" className="flex items-center gap-3 cursor-pointer group">
-                        <div className="w-12 h-12 rounded-full flex items-center justify-center transition-all group-hover:rotate-6 overflow-hidden shadow-lg">
+                        <div className="w-16 h-16 rounded-full flex items-center justify-center transition-all group-hover:rotate-6 overflow-hidden shadow-lg">
                             <img src={ASSETS_CONFIG.logo} className="w-full h-full object-cover" alt="Logo" />
                         </div>
                         <span className={`font-light text-3xl font-genty transition-colors ${(scrolled || !isHome) ? 'text-stone-900' : 'text-stone-900 md:text-white'}`}>Crazz Media</span>

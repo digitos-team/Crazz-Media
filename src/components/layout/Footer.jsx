@@ -10,7 +10,7 @@ export function Footer() {
             <div className="max-w-7xl mx-auto px-6 md:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-16">
                 <div className="col-span-1 lg:col-span-1">
                     <Link to="/" className="flex items-center gap-3 mb-8">
-                        <div className="w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center shadow-lg transition-all overflow-hidden cursor-pointer">
+                        <div className="w-12 h-12 md:w-16 md:h-16 rounded-full flex items-center justify-center shadow-lg transition-all overflow-hidden cursor-pointer">
                             <img src={ASSETS_CONFIG.logo} className="w-full h-full object-cover" alt="Logo" />
                         </div>
                         <span className="font-light text-2xl md:text-3xl font-genty text-stone-900 leading-none cursor-pointer">Crazz Media</span>
